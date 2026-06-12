@@ -1,0 +1,47 @@
+{
+  "app_id": "wizinvest",
+  "app_name": "WizInvest",
+  "version": 1,
+  "modules": [
+    {
+      "id": "dashboard",
+      "label": "Dashboard",
+      "routes": ["/dashboard"]
+    },
+    {
+      "id": "portfolio_advisor",
+      "label": "Portfolio Advisor",
+      "routes": ["/portfolio-advisor"]
+    },
+    {
+      "id": "autopilot_sell",
+      "label": "Autopilot SELL",
+      "routes": ["/autopilot"]
+    },
+    {
+      "id": "autopilot_buy",
+      "label": "Autopilot BUY",
+      "routes": ["/autopilot-buy"]
+    },
+    {
+      "id": "wealth_builder",
+      "label": "Wealth Builder",
+      "routes": ["/wealth-builder", "/wealth-builder/goal", "/wealth-builder/plan"]
+    },
+    {
+      "id": "ai_advisor",
+      "label": "AI Advisor",
+      "routes": ["/ai-action-desk"]
+    },
+    {
+      "id": "trader_desk",
+      "label": "Trader Desk",
+      "routes": ["/trader-desk", "/trader-view-advance"]
+    },
+    {
+      "id": "reports",
+      "label": "Reports",
+      "routes": ["/reports/daily-activity", "/reports/profit-journey", "/reports/gtt-inventory"]
+    }
+  ]
+}

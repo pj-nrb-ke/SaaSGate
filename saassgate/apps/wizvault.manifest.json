@@ -1,0 +1,28 @@
+{
+  "app_id": "wizvault",
+  "app_name": "WizVault",
+  "version": 1,
+  "description": "Partner learning vault and research workspace (SaaSGate reference host #2).",
+  "modules": [
+    {
+      "id": "dashboard",
+      "label": "Workspace home",
+      "routes": ["/h/wizvault/{slug}"]
+    },
+    {
+      "id": "learning_vault",
+      "label": "Learning Vault",
+      "routes": ["/h/wizvault/{slug}/vault/library", "/h/wizvault/{slug}/vault/upload"]
+    },
+    {
+      "id": "research_hub",
+      "label": "Research hub",
+      "routes": ["/h/wizvault/{slug}/vault/research", "/h/wizvault/{slug}/vault/watchlists"]
+    },
+    {
+      "id": "knowledge_exports",
+      "label": "Knowledge exports",
+      "routes": ["/h/wizvault/{slug}/vault/exports"]
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+---
+description: SaaSGate host-app integration — agents must read and maintain the integration doc
+globs:
+  - "saassgate/**"
+  - "backend/app/saassgate/**"
+  - "backend/app/api/saassgate.py"
+  - "backend/app/models/saassgate.py"
+  - "frontend/src/pages/saassgate/**"
+  - "frontend/src/utils/saassgateApi.js"
+  - "docs/SaaSGate-Integration.md"
+---
+
+# SaaSGate integration (agents)
+
+## Before any SaaSGate or host-app entitlement work
+
+1. Read **`docs/SaaSGate-Integration.md`** end-to-end.
+2. Follow its checklist for manifest, plans, signup, and runtime entitlements.
+3. If you change SaaSGate APIs, manifest schema, provisioning, or documented host integration steps, **update `docs/SaaSGate-Integration.md` in the same task** (including the Document revision table).
+
+## Scope
+
+- SaaSGate platform code: branch **`SaaSGate`** unless the product owner says otherwise.
+- SaaSGate never places or cancels broker orders; host apps keep explicit confirm flows.
+- Do not log or return license keys, broker tokens, or admin passwords in user-facing errors.
+
+## Key files
+
+- Integration guide: `docs/SaaSGate-Integration.md`
+- API: `backend/app/api/saassgate.py`
+- Manifests: `saassgate/apps/*.manifest.json`

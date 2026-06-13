@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+
+# Node / frontend
+node_modules/
+dist/
+.vite/
+
+# Env & secrets
+.env
+.env.*
+config/secrets/
+*.local.txt
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
